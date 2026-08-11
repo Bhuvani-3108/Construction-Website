@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --thm-base: #ff5e14;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.brand-section {
+  position: relative;
+  width: 100%;
+  padding: 90px 0;
+  overflow: hidden;
+  background-color: var(--thm-base);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.brand-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 94, 20, 0.9);
+}
+
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+
+.brand-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  gap: 40px;
+}
+
+.brand-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.95;
+  transition: all 0.4s ease;
+}
+
+.brand-item img {
+  max-width: 100%;
+  width: 200px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  transition: all 0.4s ease;
+}
+
+.brand-item:hover {
+  /* transform: translateY(-8px); */
+  cursor:pointer;
+}
+
+/* .brand-item:hover img {
+  transform: scale(1.05);
+} */
+
+
+@media (max-width: 991px) {
+  .brand-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+  }
+}
+
+@media (max-width: 767px) {
+  .brand-section {
+    padding: 80px 0;
+  }
+
+  .brand-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .brand-item img {
+    width: 220px;
+  }
+}

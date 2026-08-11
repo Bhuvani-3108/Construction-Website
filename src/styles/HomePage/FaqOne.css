@@ -1,0 +1,277 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --thm-base: #ff5e14;
+  --thm-black: #001659;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.faq-one {
+  position: relative;
+  display: block;
+  background: #fff;
+  padding: 120px 80px 120px;;
+  z-index: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.col-xl-6,
+.col-lg-6 {
+  position: relative;
+  width: 50%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+
+.faq-one__img {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.faq-one__img img {
+  width: 100%;
+  height:100%;
+  display: block;
+  height: auto;
+  border-radius: 6px;
+}
+
+
+.faq-one__accordion {
+  position: relative;
+  display: block;
+  padding-left: 5px;
+}
+
+
+
+.sec-title {
+  position: relative;
+  padding-bottom: 26px;
+}
+
+.sec-title__tagline {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.sec-title__tagline span {
+  color: var(--thm-base);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.sec-title__tagline .line {
+  width: 65px;
+  height: 2px;
+  background: var(--thm-base);
+  margin-left: 18px;
+}
+
+.sec-title h2 {
+  color: var(--thm-black);
+  font-size: 42px;
+  line-height: 1.2em;
+  font-weight: 700;
+}
+
+
+
+.accordion-box {
+  position: relative;
+  display: block;
+  list-style: none;
+}
+
+.accordion-box .block {
+  position: relative;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.accordion-box .block:last-child {
+  margin-bottom: 0;
+}
+
+
+.accordion-box .block .acc-btn {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  background: #e9eaec;
+  padding: 23px 90px 22px 40px;
+  border-radius: 4px;
+}
+
+.accordion-box .block .acc-btn h3 {
+  color: var(--thm-black);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.accordion-box .block .acc-btn .icon-outer {
+  position: absolute;
+  top: 50%;
+  right: 40px;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--thm-black);
+  font-size: 22px;
+}
+
+
+.accordion-box .block .acc-content {
+  background: #e9eaec;
+
+  padding-left: 40px;
+  padding-right: 40px;
+
+  max-height: 0;
+  overflow: hidden;
+
+  opacity: 0;
+
+  transition:
+    max-height 0.5s ease,
+    opacity 0.4s ease,
+    padding-bottom 0.4s ease;
+}
+
+
+.accordion-box .block .acc-content.current {
+  max-height: 300px;
+
+  opacity: 1;
+
+  padding-bottom: 39px;
+}
+
+
+.accordion-box .block .acc-content .inner {
+  position: relative;
+  display: block;
+
+  background: #ffffff;
+
+  padding: 22px 30px;
+
+  border-radius: 4px;
+}
+
+.accordion-box .block .acc-content p {
+  color: var(--thm-black);
+  font-size: 16px;
+  line-height: 1.7em;
+  font-weight: 400;
+}
+
+
+@media (max-width: 991px) {
+  .col-xl-6,
+  .col-lg-6 {
+    width: 100%;
+  }
+
+  .faq-one__img {
+    margin-bottom: 50px;
+  }
+
+  .faq-one__accordion {
+    padding-left: 0;
+  }
+
+  .sec-title h2 {
+    font-size: 36px;
+    line-height: 46px;
+  }
+}
+
+@media (max-width: 767px) {
+  .faq-one {
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .sec-title h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  .accordion-box .block .acc-btn {
+    padding-left: 25px;
+    padding-right: 70px;
+  }
+
+  .accordion-box .block .acc-btn .icon-outer {
+    right: 25px;
+  }
+
+  .accordion-box .block .acc-content {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  .accordion-box .block .acc-content .inner {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+    .faq-one {
+      padding:0 10px;
+    }
+  .sec-title__tagline span {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .sec-title h2 {
+    font-size: 20px;
+    line-height: 18px;
+    white-space:nowrap;
+  }
+
+  .accordion-box .block .acc-btn h3 {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
