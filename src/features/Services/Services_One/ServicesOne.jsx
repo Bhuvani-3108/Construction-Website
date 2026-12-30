@@ -1,7 +1,7 @@
 import React from "react";
 import "../../../styles/ServicesPages/Services_one/ServicesOne.css";
 
-import serviceImg1 from "../../../assets/images/servicesPage/service-1.jpg";
+import serviceImg1 from "../../../assets/images/ServicesPage/service-1.jpg";
 import serviceImg2 from "../../../assets/images/ServicesPage/service-2.jpg";
 import serviceImg3 from "../../../assets/images/ServicesPage/service-3.jpg";
 
